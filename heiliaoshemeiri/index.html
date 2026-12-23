@@ -1,0 +1,1116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料社每日大赛混剪_赛事看点混剪精选_混剪创作交流社区</title>
+<meta name="description" content="黑料社每日大赛混剪官方站，汇集每日大赛精彩混剪、赛事看点盘点与创作者投稿资讯，提供混剪榜单、标签筛选与创作技巧，助力观众快速找到每日好混剪。">
+<meta name="keywords" content="黑料社每日大赛混剪,每日大赛混剪,赛事混剪,混剪精选,混剪社区">
+<meta name="author" content="黑料社每日大赛混剪">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a4a'/%3E%3Cpath d='M18 20l14 12-14 12z' fill='%23f05a3c'/%3E%3Crect x='38' y='18' width='8' height='28' rx='4' fill='%23f4f1ea'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16203a;
+  --navy:#1b2a4a;
+  --navy-2:#263a63;
+  --accent:#e8502a;
+  --accent-soft:#ffe7de;
+  --gold:#f2a43a;
+  --paper:#f5f6fa;
+  --line:#dfe3ec;
+  --muted:#5c6780;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- top bar ---------- */
+.topbar{
+  background:var(--navy);
+  color:#dfe6f5;
+  font-size:.82rem;
+  padding:.5rem 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.topbar strong{color:var(--gold);font-weight:600}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.hd-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--navy);flex:0 0 auto}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--navy) 0%,var(--navy-2) 60%,var(--accent) 140%);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(27,42,74,.28);
+}
+.logo-text{line-height:1.15}
+.logo-text small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:1.5px}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .78rem;border-radius:999px;font-size:.92rem;color:#33405c;
+  transition:background .22s,color .22s,transform .22s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:#b03a1c;transform:translateY(-1px)}
+.nav a.active{background:var(--navy);color:#fff}
+.hd-actions{display:flex;gap:.5rem;align-items:center;flex:0 0 auto}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(232,80,42,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(232,80,42,.36)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--navy);background:#fff}
+.btn-ghost:hover{border-color:var(--navy);transform:translateY(-2px)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:12px;border:1.5px solid var(--line);background:#fff;position:relative}
+.nav-toggle span{position:absolute;left:11px;right:11px;height:2px;background:var(--navy);border-radius:2px;transition:transform .25s,opacity .2s}
+.nav-toggle span:nth-child(1){top:14px}
+.nav-toggle span:nth-child(2){top:20px}
+.nav-toggle span:nth-child(3){top:26px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(232,80,42,.55),transparent 60%),
+    radial-gradient(700px 400px at 6% 110%,rgba(242,164,58,.35),transparent 62%),
+    linear-gradient(160deg,#14203a 0%,#1b2a4a 48%,#22355c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 82%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;padding:clamp(2.6rem,5vw,4.6rem) 0 clamp(2.8rem,5vw,4.4rem)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:1px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.7)}}
+.hero h1{font-size:clamp(1.9rem,1.1rem + 2.9vw,3.15rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-lead{font-size:clamp(.98rem,.9rem + .35vw,1.12rem);color:#d5ddef;max-width:56ch;margin:0 0 1.6rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.9rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:460px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.stat span{font-size:.78rem;color:#c0cbe2}
+
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(8px);box-shadow:0 24px 50px rgba(0,0,0,.28);
+}
+.hero-thumb{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#0f1730}
+.hero-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.hero-card:hover .hero-thumb img{transform:scale(1.06)}
+.badge-live{
+  position:absolute;left:.7rem;top:.7rem;background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.badge-time{position:absolute;right:.7rem;bottom:.7rem;background:rgba(15,23,48,.8);color:#fff;font-size:.74rem;padding:.2rem .55rem;border-radius:6px}
+.hero-card-meta{padding:.85rem .35rem .25rem}
+.hero-card-meta h2{font-size:1.05rem;margin:0 0 .35rem;color:#fff}
+.hero-card-meta p{margin:0;font-size:.85rem;color:#bcc8e0}
+.hero-card-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+.hero-card-tags span{font-size:.74rem;color:#ffd9c9;background:rgba(232,80,42,.2);border:1px solid rgba(232,80,42,.35);padding:.12rem .55rem;border-radius:999px}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,4.4vw,4.2rem) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.2rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,1.05rem + 1.1vw,1.95rem);margin:0;color:var(--navy);letter-spacing:.5px;
+  position:relative;padding-left:.9rem;
+}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.24em;width:5px;border-radius:4px;background:linear-gradient(var(--accent),var(--gold))}
+.sec-head p{margin:.35rem 0 0;color:var(--muted);font-size:.93rem;max-width:62ch}
+.sec-head p,.sec-head h2{padding-left:0}
+.sec-head>div{padding-left:.9rem}
+
+/* category strip */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.cat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.1rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden;
+}
+.cat::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--accent-soft);transition:transform .35s}
+.cat:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d2e4}
+.cat:hover::after{transform:scale(1.35)}
+.cat h3{margin:0 0 .3rem;font-size:1.02rem;position:relative;z-index:1}
+.cat p{margin:0;font-size:.85rem;color:var(--muted);position:relative;z-index:1}
+.cat .num{display:inline-block;font-size:.75rem;font-weight:700;color:#b03a1c;background:var(--accent-soft);padding:.1rem .5rem;border-radius:999px;margin-bottom:.5rem;position:relative;z-index:1}
+
+/* filter + search */
+.toolbar{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.4rem .9rem;flex:1 1 260px;max-width:420px;transition:border-color .2s,box-shadow .2s}
+.search-box:focus-within{border-color:var(--navy);box-shadow:0 0 0 4px rgba(27,42,74,.08)}
+.search-box input{border:none;outline:none;background:none;flex:1;font-size:.93rem;padding:.35rem 0;color:var(--ink)}
+.search-box svg{width:18px;height:18px;fill:var(--muted);flex:0 0 auto}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  padding:.36rem .95rem;border-radius:999px;background:#fff;border:1.5px solid var(--line);
+  font-size:.86rem;color:#3b4863;transition:all .2s;
+}
+.chip:hover{border-color:var(--navy);color:var(--navy)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 6px 14px rgba(27,42,74,.22)}
+.filter-note{font-size:.85rem;color:var(--muted)}
+.filter-note b{color:var(--accent);font-weight:700}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:1.4rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(22,32,58,.14);border-color:#cbd4e6}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9ecf3}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.card:hover .card-media img{transform:scale(1.07)}
+.card-media .tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.92);color:var(--navy);
+  font-size:.72rem;font-weight:700;padding:.18rem .55rem;border-radius:6px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted);flex:1}
+.card-foot{display:flex;align-items:center;gap:.6rem;padding-top:.35rem;border-top:1px dashed var(--line);margin-top:.2rem}
+.card-foot .meta{font-size:.78rem;color:var(--muted);margin-right:auto}
+.act{display:inline-flex;align-items:center;gap:.28rem;font-size:.82rem;color:#4b5872;padding:.28rem .5rem;border-radius:8px;transition:background .2s,color .2s,transform .2s}
+.act:hover{background:#eef1f8;transform:translateY(-1px)}
+.act svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.act.liked{color:var(--accent);background:var(--accent-soft)}
+.act.liked svg{fill:var(--accent);stroke:var(--accent)}
+.act.saved{color:#1f7a5a;background:#dcf3ea}
+.act.saved svg{fill:#1f7a5a;stroke:#1f7a5a}
+.empty{grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);background:#fff;border:1.5px dashed var(--line);border-radius:var(--radius)}
+
+/* article / list section */
+.article-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:1.6rem;align-items:start}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+}
+.post h3{margin:0 0 .7rem;font-size:1.18rem;color:var(--navy)}
+.post p{margin:0 0 .9rem;color:#3c4761;font-size:.94rem}
+.post p:last-child{margin-bottom:0}
+.side-list{display:flex;flex-direction:column;gap:1rem}
+.side-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1rem;display:flex;gap:.85rem;align-items:flex-start}
+.side-item .idx{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:var(--navy);color:#fff;font-size:.82rem;font-weight:700;
+}
+.side-item h4{margin:0 0 .2rem;font-size:.94rem}
+.side-item span{font-size:.8rem;color:var(--muted)}
+
+/* process timeline */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;counter-reset:st}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;position:relative;transition:transform .25s,box-shadow .25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:st;content:"0" counter(st);
+  font-size:1.5rem;font-weight:800;color:var(--accent-soft);
+  display:block;margin-bottom:.35rem;letter-spacing:1px;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.86rem;color:var(--muted)}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:#c2cde3;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--navy);
+}
+.faq-q i{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--paper);
+  display:grid;place-items:center;font-style:normal;color:var(--accent);font-weight:800;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q i{transform:rotate(45deg);background:var(--accent-soft)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;font-size:.9rem;color:var(--muted)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--navy) 0%,#263a63 62%,#37496f 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,3.6vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;position:relative;overflow:hidden;
+}
+.cta-band::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(232,80,42,.28)}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,1rem + 1vw,1.7rem);position:relative}
+.cta-band p{margin:0 0 1.1rem;color:#cfd8eb;font-size:.94rem;position:relative;max-width:56ch}
+.cta-band .btn{position:relative}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;position:relative;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:var(--ink);color:#b9c3d8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer p{margin:0 0 .7rem;font-size:.86rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer ul a{font-size:.86rem;color:#b9c3d8;transition:color .2s,padding-left .2s}
+.site-footer ul a:hover{color:var(--gold);padding-left:4px}
+.ft-bottom{padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8d9ab5}
+.ft-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+.ft-logo .logo-mark{box-shadow:none}
+
+/* back to top */
+.to-top{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:70;
+  width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(22,32,58,.34);
+  opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .28s,transform .28s,background .2s;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:90;
+  background:rgba(22,32,58,.95);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,20,36,.6);z-index:95;display:grid;place-items:center;
+  padding:1rem;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(520px,94vw);max-height:86vh;overflow:auto;
+  transform:translateY(16px) scale(.98);transition:transform .28s;box-shadow:0 30px 60px rgba(0,0,0,.3);
+}
+.modal-mask.show .modal{transform:translateY(0) scale(1)}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem;color:var(--navy)}
+.modal p{margin:0 0 .8rem;font-size:.9rem;color:var(--muted)}
+.modal .field{margin-bottom:.9rem}
+.modal label{display:block;font-size:.84rem;color:#3b4863;margin-bottom:.3rem;font-weight:600}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.6rem .75rem;font:inherit;font-size:.9rem;
+  background:#fbfbfe;transition:border-color .2s,box-shadow .2s;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 4px rgba(27,42,74,.08)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.modal-close{position:absolute;top:.8rem;right:.8rem}
+.modal-wrap{position:relative}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .article-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .ft-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem;display:none;
+    box-shadow:0 14px 28px rgba(22,32,58,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .hd-actions .btn-ghost{display:none}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .stat b{font-size:1.1rem}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+  .sec-head{margin-bottom:1.3rem}
+}
+@media (max-width:520px){
+  .ft-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-stats{grid-template-columns:1fr;max-width:100%}
+  .toolbar{gap:.7rem}
+  .search-box{max-width:100%}
+  .topbar .wrap{font-size:.76rem}
+  .hd-actions .btn-primary{padding:.5rem .85rem;font-size:.84rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"黑料社每日大赛混剪",
+  "url":"https://example.com/",
+  "logo":"https://example.com/logo.png",
+  "description":"黑料社每日大赛混剪官方站点，聚合每日大赛精彩混剪、赛事看点盘点、创作者投稿与混剪榜单。",
+  "sameAs":["https://example.com/about"],
+  "foundingDate":"2021-06-18",
+  "areaServed":"CN",
+  "knowsAbout":["赛事混剪","每日大赛混剪","混剪精选","混剪创作"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料社每日大赛混剪",
+  "url":"https://example.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>每日赛程更新：<strong>2026/12/3 08:30</strong>　当日混剪已上线 <strong>36</strong> 支</span>
+    <span>混剪投稿通道开放中 · 混剪精选周榜同步更新</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap hd-inner">
+    <a class="logo" href="#top" aria-label="黑料社每日大赛混剪首页">
+      <span class="logo-mark" aria-hidden="true">混</span>
+      <span class="logo-text">黑料社每日大赛混剪<small>DAILY MATCH CLIP</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#categories">混剪栏目</a>
+      <a href="#ranking">今日榜单</a>
+      <a href="#featured">混剪精选</a>
+      <a href="#creator">创作手记</a>
+      <a href="#workflow">制作流程</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="hd-actions">
+      <button class="btn btn-ghost" id="openSubmit" type="button">投稿入口</button>
+      <a class="btn btn-primary" href="#featured">看今日混剪</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><i></i>2026/12/3 每日大赛混剪已开播</span>
+        <h1 id="heroTitle">黑料社每日大赛混剪：把每一场赛事的高光，剪成一部<em>每日混剪</em></h1>
+        <p class="hero-lead">专注赛事混剪与每日大赛混剪的整理与呈现，覆盖高燃集锦、逆风翻盘、镜头调度解析与创作者手记。每一条混剪都标明清赛日、素材来源与剪辑节奏，帮助观众在三分钟内看懂今日看点。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#ranking">查看今日混剪榜单</a>
+          <a class="btn btn-ghost" href="#featured" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32);color:#fff">浏览混剪精选</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,286</b><span>累计混剪作品</span></div>
+          <div class="stat"><b>36</b><span>今日新增混剪</span></div>
+          <div class="stat"><b>4.8/5</b><span>观众综合评分</span></div>
+        </div>
+      </div>
+
+      <article class="hero-card">
+        <div class="hero-thumb">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="剪辑师在双屏工作站前进行每日大赛混剪的多轨道时间线编辑" loading="lazy" width="900" height="563">
+          <span class="badge-live">今日主推</span>
+          <span class="badge-time">03:42</span>
+        </div>
+        <div class="hero-card-meta">
+          <h2>第七轮焦点战 · 终场九分钟混剪</h2>
+          <p>以鼓点为节拍切分攻防转换，保留两次逆转判罚的原始解说声轨，是今日混剪中节奏最紧凑的一支。</p>
+          <div class="hero-card-tags">
+            <span>高燃集锦</span><span>镜头调度</span><span>原声保留</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="reveal" aria-labelledby="catTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="catTitle">混剪栏目：按看点组织的每日大赛混剪</h2>
+          <p>每日大赛混剪不是简单拼接，而是按看点归类。以下栏目对应混剪里最常出现的四类叙事结构，方便快速定位想看的片段。</p>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <article class="cat">
+          <span class="num">栏目一</span>
+          <h3>高燃集锦混剪</h3>
+          <p>以爆发段落为主线的混剪，剪辑点落在得分瞬间与观众反应之间，适合短时浏览。</p>
+        </article>
+        <article class="cat">
+          <span class="num">栏目二</span>
+          <h3>逆风翻盘混剪</h3>
+          <p>保留比分变化与暂停细节，用倒叙结构组织段落，让混剪自带悬念。</p>
+        </article>
+        <article class="cat">
+          <span class="num">栏目三</span>
+          <h3>镜头调度解析混剪</h3>
+          <p>逐帧对照机位切换与节奏卡点，讲解每日大赛混剪为何好看。</p>
+        </article>
+        <article class="cat">
+          <span class="num">栏目四</span>
+          <h3>创作者手记混剪</h3>
+          <p>剪辑师自述素材取舍、音乐挑选与调色思路，供同好交流。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" class="reveal" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="rankTitle">今日榜单：可筛选的每日大赛混剪素材库</h2>
+          <p>支持关键词搜索与标签筛选，输入片名、看点或剪辑手法即可实时过滤。所有作品均为当日赛程整理，编号按发布时间排序。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 105.3 12.8l4.2 4.2 1.4-1.4-4.2-4.2A7.5 7.5 0 0010.5 3zm0 2a5.5 5.5 0 110 11 5.5 5.5 0 010-11z"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索混剪：例如 逆转、原声、快切" aria-label="搜索每日大赛混剪作品">
+        </label>
+        <div class="chips" id="chipBar" role="group" aria-label="混剪标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="高燃" aria-pressed="false" type="button">高燃</button>
+          <button class="chip" data-tag="逆转" aria-pressed="false" type="button">逆转</button>
+          <button class="chip" data-tag="原声" aria-pressed="false" type="button">原声</button>
+          <button class="chip" data-tag="快切" aria-pressed="false" type="button">快切</button>
+        </div>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示 <b>6</b> 支混剪</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tags="高燃 快切" data-title="终场九分钟 逆风翻盘 高燃混剪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="赛场上队员在关键时刻完成反超后的集体庆祝画面，用于高燃混剪封面" loading="lazy" width="700" height="438">
+            <span class="tagline">编号 1203-01</span>
+          </div>
+          <div class="card-body">
+            <h3>终场九分钟：一镜到底式高燃混剪</h3>
+            <p>把最后九分钟拆成七个小节，每节以一次攻防转换收尾，快切节奏与鼓点同步，是今日榜单点击最多的一支每日大赛混剪。</p>
+            <div class="card-foot">
+              <span class="meta">剪辑：林陌 · 03:42</span>
+              <button class="act like" type="button" data-like="118">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7C19 15.6 12 20 12 20z"/></svg>
+                <span class="count">118</span>
+              </button>
+              <button class="act save" type="button" aria-label="收藏这支混剪">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="逆转 原声" data-title="落后十一分 暂停 原声逆转混剪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="教练在暂停时段向队员布置战术的现场画面，构成逆转混剪的叙事转折" loading="lazy" width="700" height="438">
+            <span class="tagline">编号 1203-02</span>
+          </div>
+          <div class="card-body">
+            <h3>落后十一分：保留暂停声轨的逆转混剪</h3>
+            <p>不配背景音乐，仅用现场原声与计分提示音串联段落。混剪刻意保留了两秒空白，让逆转的紧张感自然生长。</p>
+            <div class="card-foot">
+              <span class="meta">剪辑：周彻 · 04:15</span>
+              <button class="act like" type="button" data-like="96">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7C19 15.6 12 20 12 20z"/></svg>
+                <span class="count">96</span>
+              </button>
+              <button class="act save" type="button" aria-label="收藏这支混剪">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高燃" data-title="五机位 观众席 高燃剪辑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="看台上观众举牌呐喊的长焦镜头，用于五机位混剪的情绪镜头" loading="lazy" width="700" height="438">
+            <span class="tagline">编号 1203-03</span>
+          </div>
+          <div class="card-body">
+            <h3>五机位剪法：把观众席也剪进主线</h3>
+            <p>混剪把观众反应当作情绪标点，每两次击球插入一次看台镜头，让每日大赛混剪的呼吸感明显增强。</p>
+            <div class="card-foot">
+              <span class="meta">剪辑：陈默 · 02:58</span>
+              <button class="act like" type="button" data-like="74">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7C19 15.6 12 20 12 20z"/></svg>
+                <span class="count">74</span>
+              </button>
+              <button class="act save" type="button" aria-label="收藏这支混剪">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="快切 原声" data-title="十分钟快切 解说 节奏混剪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=70" alt="耳机与音频线放在桌面上的特写，对应混剪中的原声与解说音轨处理" loading="lazy" width="700" height="438">
+            <span class="tagline">编号 1203-04</span>
+          </div>
+          <div class="card-body">
+            <h3>十分钟快切：跟着解说的语速走</h3>
+            <p>混剪严格对齐解说的重音位置，画面切点落在形容词之前，节奏干脆。适合作为剪辑练习的对照样本。</p>
+            <div class="card-foot">
+              <span class="meta">剪辑：苏遥 · 05:06</span>
+              <button class="act like" type="button" data-like="63">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7C19 15.6 12 20 12 20z"/></svg>
+                <span class="count">63</span>
+              </button>
+              <button class="act save" type="button" aria-label="收藏这支混剪">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="逆转" data-title="加时段落 倒叙 逆转结构混剪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="计时器与记录本并置的静物画面，用于加时逆转混剪的时间线索" loading="lazy" width="700" height="438">
+            <span class="tagline">编号 1203-05</span>
+          </div>
+          <div class="card-body">
+            <h3>加时段落：先看结果，再回看过程</h3>
+            <p>倒叙结构的混剪先给终局，再逐层剥开。每日大赛混剪中少见的非线性剪法，叙事完整度高。</p>
+            <div class="card-foot">
+              <span class="meta">剪辑：许清 · 03:31</span>
+              <button class="act like" type="button" data-like="52">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7C19 15.6 12 20 12 20z"/></svg>
+                <span class="count">52</span>
+              </button>
+              <button class="act save" type="button" aria-label="收藏这支混剪">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高燃 逆转 快切" data-title="全天赛程 综述 快切混剪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=70" alt="场馆外立面与赛事灯箱的景象，用于全天赛程综述混剪的开场镜头" loading="lazy" width="700" height="438">
+            <span class="tagline">编号 1203-06</span>
+          </div>
+          <div class="card-body">
+            <h3>全天赛程综述：六场焦点串成一条线</h3>
+            <p>按开赛时间顺序推进，每场只留一个代表镜头，最终汇成三十秒高潮段落，是一支结构完整的每日大赛混剪。</p>
+            <div class="card-foot">
+              <span class="meta">剪辑：叶舟 · 06:24</span>
+              <button class="act like" type="button" data-like="141">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.3A4.1 4.1 0 0112 8a4.1 4.1 0 017 2.7C19 15.6 12 20 12 20z"/></svg>
+                <span class="count">141</span>
+              </button>
+              <button class="act save" type="button" aria-label="收藏这支混剪">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section id="featured" class="reveal" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="featTitle">混剪精选：三条值得反复看的今日混剪</h2>
+          <p>由编辑与观众共同打分选出。每条混剪都附有看点说明，帮助判断它适合学习剪法，还是适合单纯享受节奏。</p>
+        </div>
+      </div>
+
+      <div class="article-grid">
+        <article class="post">
+          <h3>精选一：把比分字幕做成交互节奏的混剪</h3>
+          <p>这支每日大赛混剪没有使用花哨转场，而是让比分字幕承担节奏功能。每当比分变化，字幕块会从画面右侧滑入半格，与音乐的弱拍错开，反而制造出轻微的紧张感。混剪作者表示，字幕位移的幅度只有画面的百分之四，既能被看见，又不会抢走主体动作的注意力。</p>
+          <p>更值得借鉴的是音轨处理：把现场环境音降低六分贝，只保留击打瞬间的瞬态，再叠加一层低频铺底。这样处理之后，混剪里的每一次得分都像一次“落锤”，情绪推进十分明确。对刚接触赛事混剪的创作者来说，这支作品是理解“节奏由信息控制”的好样本。</p>
+          <p>在素材选取上，它刻意舍弃了赛后采访与慢动作回放，只保留攻防转换的完整片段。虽然时长因此缩短到三分钟出头，但叙事密度明显更高，也让每日大赛混剪的观看体验更加连贯。</p>
+        </article>
+
+        <aside class="side-list" aria-label="今日混剪热度排行">
+          <div class="side-item">
+            <span class="idx">1</span>
+            <div>
+              <h4>全天赛程综述混剪</h4>
+              <span>播放 2.4 万 · 收藏 1,180</span>
+            </div>
+          </div>
+          <div class="side-item">
+            <span class="idx">2</span>
+            <div>
+              <h4>终场九分钟高燃混剪</h4>
+              <span>播放 2.1 万 · 收藏 960</span>
+            </div>
+          </div>
+          <div class="side-item">
+            <span class="idx">3</span>
+            <div>
+              <h4>落后十一分逆转混剪</h4>
+              <span>播放 1.8 万 · 收藏 742</span>
+            </div>
+          </div>
+          <div class="side-item">
+            <span class="idx">4</span>
+            <div>
+              <h4>五机位观众席混剪</h4>
+              <span>播放 1.3 万 · 收藏 508</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW -->
+  <section id="workflow" class="reveal" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="flowTitle">制作流程：一条每日大赛混剪的完整路径</h2>
+          <p>从拿到赛程素材到发布成片，一支混剪通常经历五个环节。流程固定下来之后，每日大赛混剪的产出质量会更稳定。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>素材归档</h3>
+          <p>按赛程编号与机位分类，标记关键时间点，避免剪辑时反复翻找原始文件。</p>
+        </article>
+        <article class="step">
+          <h3>看点提炼</h3>
+          <p>先写下三条最值得看的看点，再决定混剪的叙事顺序，不急着动手切。</p>
+        </article>
+        <article class="step">
+          <h3>粗剪排序</h3>
+          <p>只做顺序与时长控制，暂时不加转场与字幕，先保证叙事完整。</p>
+        </article>
+        <article class="step">
+          <h3>节奏精剪</h3>
+          <p>对齐音乐重音与画面切点，控制每段镜头不超过四秒，保持观看兴奋度。</p>
+        </article>
+        <article class="step">
+          <h3>调色与发布</h3>
+          <p>统一色温与对比度，导出前检查字幕安全区，再提交至投稿入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATOR -->
+  <section id="creator" class="reveal" aria-labelledby="creatorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="creatorTitle">创作手记：混剪作者都在讨论什么</h2>
+          <p>来自稿件附言与评论区的高频话题，整理成三段可供参考的经验。它们都围绕同一件事：如何让每日大赛混剪既准确又好看。</p>
+        </div>
+      </div>
+      <div class="card-grid">
+        <article class="post" style="padding:1.3rem">
+          <h3>关于原声与配乐的取舍</h3>
+          <p>多数作者建议先完成无音乐版本，确认叙事成立后再加入配乐。原声包含的信息量往往被低估，尤其是口令与现场环境音。混剪将两者分层处理，主线保留原声，情绪段落叠乐，是当前较稳妥的做法。</p>
+        </article>
+        <article class="post" style="padding:1.3rem">
+          <h3>关于节奏点的选取</h3>
+          <p>节奏点不必与重音完全重合，偏移一至两帧反而更自然。赛事混剪里常把切点放在动作完成之后，让观众先看清结果，再听到落点，这种“延迟满足”是每日大赛混剪耐看的关键。</p>
+        </article>
+        <article class="post" style="padding:1.3rem">
+          <h3>关于时长控制</h3>
+          <p>三到五分钟是最受认可的区间。过短难以铺陈逆转，过长则会稀释高光。建议在成片后先完整看一遍，凡是可以跳过而不影响理解的段落，都应当被剪掉，这也是混剪与集锦录像的分界线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="投稿与订阅">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你剪好的每日大赛混剪交给我们</h2>
+          <p>无论是三分钟高燃集锦，还是十分钟结构解析，只要标注清楚赛程日期与素材来源，都可以通过投稿入口提交。编辑团队会在两个工作日内给出反馈，优质作品将进入次日混剪精选栏目。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubmit2" type="button">立即投稿</button>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.32);color:#fff">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="reveal" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="faqTitle">常见问题：关于每日大赛混剪的十个疑问</h2>
+          <p>以下问题来自投稿者与观众的常见留言，答案按当前站点规则整理。</p>
+        </div>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每日大赛混剪的更新频率是怎样的？<i>+</i></button>
+          <div class="faq-a"><p>每个赛日结束后集中整理，通常在次日上午八点半前完成当日混剪上线。遇到赛程密集的日期，会按栏目拆分发布，保证高燃集锦与逆转结构两条主线都能及时呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿对时长和分辨率有什么要求？<i>+</i></button>
+          <div class="faq-a"><p>建议时长控制在三至八分钟，分辨率不低于 1080p，帧率与原始素材保持一致。投稿时请附一段不少于八十字的剪辑说明，写清看点与使用的素材区间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以用自己的音乐做混剪吗？<i>+</i></button>
+          <div class="faq-a"><p>可以，但需确保音乐使用权清晰，避免使用未授权的商用曲目。若使用现场原声作为主线，请在说明中注明原声保留段落，便于编辑复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">混剪精选是如何评选的？<i>+</i></button>
+          <div class="faq-a"><p>由编辑打分与观众互动数据共同决定，编辑侧重叙事完整度与剪法可学性，观众侧侧重观看完成率与收藏量。两类分数按六比四加权后排序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些混剪只保留原声？<i>+</i></button>
+          <div class="faq-a"><p>原声混剪适合强调真实感与临场感，尤其是局势反复的比赛。去掉配乐之后，暂停、口令与观众声音会成为节奏来源，对剪辑点的控制要求也更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单里的混剪会长期保留吗？<i>+</i></button>
+          <div class="faq-a"><p>当日榜单保留七天，之后转入栏目归档。归档作品仍可通过标签检索到，但不再参与当日排名，也不会重复出现在首页主推位置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-logo"><span class="logo-mark" aria-hidden="true">混</span><span>黑料社每日大赛混剪</span></div>
+        <p>专注赛事混剪的内容整理与创作者交流，每日更新混剪榜单、看点解析与制作经验，力求把每日大赛混剪做得清晰、耐看、可参考。</p>
+        <p>赛事版权归各赛事主办方所有，本站混剪作品均为二次创作与交流展示用途。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#categories">混剪栏目</a></li>
+          <li><a href="#ranking">今日榜单</a></li>
+          <li><a href="#featured">混剪精选</a></li>
+          <li><a href="#creator">创作手记</a></li>
+          <li><a href="#workflow">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#ranking">高燃混剪</a></li>
+          <li><a href="#ranking">逆风翻盘</a></li>
+          <li><a href="#ranking">原声剪辑</a></li>
+          <li><a href="#ranking">快切节奏</a></li>
+          <li><a href="#faq">投稿规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="#faq">投稿审核说明</a></li>
+          <li><a href="#faq">版权与授权</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2026 黑料社每日大赛混剪 · 内容更新至 2026/12/3</span>
+      <span>每日大赛混剪 · 赛事看点 · 创作者交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-wrap">
+    <div class="modal">
+      <button class="btn btn-ghost modal-close" id="closeSubmit" type="button" aria-label="关闭投稿窗口">关闭</button>
+      <h3 id="submitTitle">投稿入口 · 每日大赛混剪</h3>
+      <p>填写作品信息后提交，编辑团队会在两个工作日内通过站内信回复审核结果。</p>
+      <form id="submitForm" novalidate>
+        <div class="field">
+          <label for="fName">作品名称</label>
+          <input id="fName" name="title" type="text" placeholder="例如：终场九分钟高燃混剪" required>
+        </div>
+        <div class="field">
+          <label for="fCat">所属栏目</label>
+          <select id="fCat" name="category">
+            <option>高燃集锦混剪</option>
+            <option>逆风翻盘混剪</option>
+            <option>镜头调度解析混剪</option>
+            <option>创作者手记混剪</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fDesc">剪辑说明</label>
+          <textarea id="fDesc" name="desc" rows="4" placeholder="写下看点、素材区间与剪辑手法，不少于八十字"></textarea>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" id="cancelSubmit" type="button">再想想</button>
+          <button class="btn btn-primary" type="submit">提交作品</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- filter + search ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var old = grid.querySelector('.empty');
+    if(shown === 0){
+      if(!old){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.innerHTML = '没有找到匹配的混剪，试试更换关键词，或切换回“全部”标签。';
+        grid.appendChild(d);
+      }
+    } else if(old){
+      old.remove();
+    }
+    filterNote.innerHTML = '当前显示 <b>' + shown + '</b> 支混剪';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* ---------- like / save ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    var saveBtn = e.target.closest('.act.save');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var base = parseInt(likeBtn.getAttribute('data-like'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      countEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞这条混剪' : '已取消点赞');
+    }
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-label', saved ? '已收藏，点击取消' : '收藏这支混剪');
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* ---------- copy link ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本站链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); showToast('本站链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      tmp.remove();
+    }
+  });
+
+  /* ---------- modal ---------- */
+  var mask = document.getElementById('submitMask');
+  var openers = [document.getElementById('openSubmit'), document.getElementById('openSubmit2')];
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){ document.getElementById('fName').focus(); }, 60);
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  openers.forEach(function(b){ if(b) b.addEventListener('click', openModal); });
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var desc = document.getElementById('fDesc').value.trim();
+    if(!name){ showToast('请先填写作品名称'); document.getElementById('fName').focus(); return; }
+    if(desc.length < 20){ showToast('剪辑说明请不少于二十字'); document.getElementById('fDesc').focus(); return; }
+    closeModal();
+    this.reset();
+    showToast('投稿已提交，编辑将在两个工作日内回复');
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 480);
+      ticking = false;
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- scroll reveal + active nav ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+
+    var sections = document.querySelectorAll('main section[id]');
+    var navLinks = document.querySelectorAll('#mainNav a');
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ spy.observe(s); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
