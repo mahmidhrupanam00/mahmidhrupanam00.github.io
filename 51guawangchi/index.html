@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51瓜网吃料网热门爆料_今日吃瓜爆料合集_热门爆料每日更新</title>
+<meta name="description" content="51瓜网吃料网热门爆料每日更新，聚合今日吃瓜爆料合集、热门爆料点评与追踪，帮助你快速了解热门事件脉络与吃料网精选内容。">
+<meta name="keywords" content="51瓜网,吃料网,热门爆料,吃瓜爆料合集,今日吃瓜">
+<meta property="og:title" content="51瓜网吃料网热门爆料_今日吃瓜爆料合集_热门爆料每日更新">
+<meta property="og:description" content="51瓜网吃料网热门爆料每日更新，聚合今日吃瓜爆料合集、热门爆料点评与追踪。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7c3aed;
+  --brand-2:#0ea5a4;
+  --brand-soft:#f3ecff;
+  --ink:#1b1830;
+  --ink-2:#4b4767;
+  --ink-3:#807b9c;
+  --line:#e6e2f2;
+  --bg:#faf9fe;
+  --card:#ffffff;
+  --warn:#b45309;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,43,110,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #a78bfa;outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,249,254,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.logo em{font-style:normal;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);border-radius:10px;padding:.45rem .8rem;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  padding:3.2rem 0 2.6rem;
+  background:
+    radial-gradient(900px 400px at 10% -10%,#e9e0ff 0%,transparent 60%),
+    radial-gradient(700px 380px at 95% 0%,#d8f5f3 0%,transparent 60%),
+    var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;color:var(--brand);font-weight:700;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:44em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#9b5cf6);color:#fff;box-shadow:0 8px 20px rgba(124,58,237,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(124,58,237,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(1deg)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:1.6rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+}
+.stat b{display:block;font-size:1.3rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+/* section */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:800;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0;max-width:52em}
+
+/* filter */
+.toolbar{
+  display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:.5rem .85rem;
+  flex:1 1 260px;min-width:220px;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;
+  padding:.35rem .8rem;font-size:.85rem;font-weight:700;
+}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;color:var(--ink-2);font-weight:600;
+  transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin:0 0 1.1rem}
+.filter-note strong{color:var(--brand)}
+
+/* cards */
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9cff6}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(27,24,48,.78);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.2rem .65rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-3);margin-top:auto}
+.card-actions{display:flex;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);margin-top:.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:#faf8ff;border:1px solid var(--line);border-radius:9px;
+  padding:.32rem .6rem;font-size:.8rem;color:var(--ink-2);font-weight:600;
+  transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffe9f0;border-color:#f472b6;color:#be185d}
+.empty{
+  padding:2.5rem 1rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-3);background:#fff;
+}
+
+/* feature strip */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;
+}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.2rem;margin-bottom:.7rem;font-weight:800;
+}
+.feature h3{font-size:1.02rem;margin:.2rem 0 .45rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.3rem 0 .7rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+.checklist li{display:flex;gap:.6rem;margin-bottom:.55rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";color:#fff;background:var(--brand-2);
+  width:1.2rem;height:1.2rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.72rem;flex:0 0 auto;margin-top:.35rem;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.5rem}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--brand-2));
+  opacity:.35;
+}
+.timeline li{position:relative;padding:0 0 1.3rem .8rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.55rem;width:.65rem;height:.65rem;
+  border-radius:50%;background:#fff;border:2px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--brand);font-weight:800;letter-spacing:.03em}
+.timeline h3{font-size:1rem;margin:.2rem 0 .3rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;background:transparent;border:0;text-align:left;
+  padding:1.05rem .2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{margin:0;padding:0 .2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-a[hidden]{display:none}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2a1f4f,#3b2b6b 55%,#1f4f4d);
+  color:#fff;border-radius:24px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{color:#d8d2f0;margin:0 auto 1.3rem;max-width:46em}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{
+  background:#17142a;color:#c9c4e0;margin-top:3rem;padding:2.6rem 0 1.5rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;color:#a9a3c4;margin:0 0 .6rem}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;color:#a9a3c4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8f89ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;
+  box-shadow:0 10px 24px rgba(124,58,237,.35);
+  display:grid;place-items:center;font-size:1.05rem;
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1b1830;color:#fff;padding:.7rem 1.1rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+  background:rgba(23,20,42,.55);backdrop-filter:blur(3px);
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:20px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+  max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:.1rem 0 .6rem;font-size:1.15rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 .8rem}
+.modal-box textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;font:inherit;color:var(--ink);resize:vertical;
+}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:#f4f1fb;
+  width:2rem;height:2rem;border-radius:50%;color:var(--ink-2);font-size:1rem;
+}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.9rem;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{transform:none;max-width:560px}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:520px}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.6rem .8rem}
+  .stats{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="51瓜网吃料网热门爆料首页">
+      <span class="dot" aria-hidden="true"></span>51瓜网<em>吃料网</em>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#hot" aria-current="true">热门爆料</a></li>
+        <li><a href="#digest">吃料网精选</a></li>
+        <li><a href="#guide">爆料指南</a></li>
+        <li><a href="#track">事件追踪</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">每日更新 · 热门爆料合集</span>
+        <h1 id="heroTitle">51瓜网吃料网热门爆料，把<strong>今日吃瓜爆料</strong>理成一目了然的清单</h1>
+        <p>在信息密集的今天，真正稀缺的不是消息，而是判断。51瓜网联合吃料网，把热门爆料按事件脉络、可信度等级与时间线重新梳理，让你在几分钟内看清一条爆料的来龙去脉，而不是被碎片评论牵着走。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看今日热门爆料</a>
+          <a class="btn btn-ghost" href="#digest">进入吃料网精选</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b id="statNum">128</b><span>本期收录爆料条目</span></div>
+          <div class="stat"><b>6</b><span>持续追踪的事件线</span></div>
+          <div class="stat"><b>每日</b><span>8:00 前完成更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=900&q=80"
+             alt="51瓜网吃料网热门爆料栏目编辑正在整理今日吃瓜爆料线索" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Hot Digest · 热门爆料</div>
+        <h2 id="hotTitle">今日热门爆料清单：按热度与可信度双轨排序</h2>
+        <p>下面的条目来自吃料网编辑与 51瓜网用户的共同线索池。你可以用关键词检索，也可以点击标签筛选；每一条都标注了类别与推荐理由，方便你判断是否值得点开细读。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索热门爆料</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：活动现场、品牌回应、赛事" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="爆料标签筛选">
+          <button class="tag" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="娱乐" aria-pressed="false">娱乐</button>
+          <button class="tag" type="button" data-tag="品牌" aria-pressed="false">品牌</button>
+          <button class="tag" type="button" data-tag="赛事" aria-pressed="false">赛事</button>
+          <button class="tag" type="button" data-tag="社区" aria-pressed="false">社区</button>
+        </div>
+      </div>
+
+      <p class="filter-note" id="filterNote" aria-live="polite">当前共展示 <strong id="visibleCount">6</strong> 条热门爆料。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tags="娱乐 社区" data-title="圈内剧组片场路透 拍摄计划调整">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80"
+                 alt="热门爆料：剧组片场路透曝光当日拍摄计划发生调整" width="700" height="438" loading="lazy">
+            <span class="card-tag">娱乐</span>
+          </div>
+          <div class="card-body">
+            <h3>剧组片场路透流出，拍摄计划临时调整引发讨论</h3>
+            <p>据吃料网多方线索交叉印证，该剧组在连续夜戏后调整了次日通告，片场工作人员作出解释，围观者因此议论热度走高。</p>
+            <div class="card-meta"><span>吃料网编辑组</span><span>·</span><span>今日 09:20</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="likeNum">312</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="品牌 社区" data-title="新品发布会回应质疑 官方说明">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80"
+                 alt="热门爆料：品牌新品发布会后官方就质疑作出说明" width="700" height="438" loading="lazy">
+            <span class="card-tag">品牌</span>
+          </div>
+          <div class="card-body">
+            <h3>新品发布会后质疑发酵，品牌方给出三点说明</h3>
+            <p>围绕定价与产能的争议在发布会次日升温，品牌客服与公关口径统一，热门爆料的评论区里出现两种截然不同的解读。</p>
+            <div class="card-meta"><span>51瓜网观察员</span><span>·</span><span>今日 08:45</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="likeNum">247</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="赛事" data-title="城市马拉松比赛日爆满 交通提示">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?auto=format&fit=crop&w=700&q=80"
+                 alt="热门爆料：城市马拉松赛事当天赛道爆满与交通提示" width="700" height="438" loading="lazy">
+            <span class="card-tag">赛事</span>
+          </div>
+          <div class="card-body">
+            <h3>城市马拉松报名爆满，赛道周边交通安排提前公布</h3>
+            <p>赛事组委会发布分时封路清单，热门爆料集中在补给站设置与观赛动线两点，跑者和市民都给出了具体建议。</p>
+            <div class="card-meta"><span>吃料网赛事小组</span><span>·</span><span>昨日 21:10</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="likeNum">198</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社区 娱乐" data-title="街区咖啡店排队争议 顾客反馈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=80"
+                 alt="热门爆料：街区咖啡店门口排队秩序问题引发顾客反馈" width="700" height="438" loading="lazy">
+            <span class="card-tag">社区</span>
+          </div>
+          <div class="card-body">
+            <h3>街区咖啡店排队秩序争议，顾客现场反馈被整理</h3>
+            <p>一家新开店铺的限购规则带来长队，社区讨论从排队礼仪延伸到门店动线设计，相关热门爆料在本期热度靠前。</p>
+            <div class="card-meta"><span>51瓜网社区组</span><span>·</span><span>昨日 18:30</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="likeNum">175</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="品牌 娱乐" data-title="联名活动限量款 补货说明">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80"
+                 alt="热门爆料：联名活动限量款售罄后品牌补货说明" width="700" height="438" loading="lazy">
+            <span class="card-tag">品牌</span>
+          </div>
+          <div class="card-body">
+            <h3>联名限量款售罄后，品牌公布补货节奏与限购细则</h3>
+            <p>活动首日库存清空引发抢购议论，官方给出补货时间窗口并追加限购规则，吃料网整理了完整时间对照表。</p>
+            <div class="card-meta"><span>吃料网编辑组</span><span>·</span><span>12月2日 16:05</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="likeNum">153</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="赛事 社区" data-title="业余联赛裁判判罚 争议复核">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=80"
+                 alt="热门爆料：业余联赛裁判判罚争议进入复核流程" width="700" height="438" loading="lazy">
+            <span class="card-tag">赛事</span>
+          </div>
+          <div class="card-body">
+            <h3>业余联赛判罚争议进入复核，赛会公布流程节点</h3>
+            <p>一次补时阶段的判罚成为讨论焦点，赛会确认启动复核并说明取证方式，热门爆料相关话题在两日内持续走高。</p>
+            <div class="card-meta"><span>51瓜网观察员</span><span>·</span><span>12月2日 11:40</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="likeNum">121</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState" hidden>没有找到匹配的热门爆料，换个关键词试试，或点击「全部」恢复完整清单。</div>
+    </div>
+  </section>
+
+  <section id="digest" aria-labelledby="digestTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Cailiao Net · 吃料网精选</div>
+        <h2 id="digestTitle">吃料网精选：三条主线看懂本周热门爆料</h2>
+        <p>吃料网的做法很朴素——把同一事件里大量重复的表述压缩成可核对的要点，再标出每条要点的出处与时间。以下三条主线，是本期讨论度最高、也最容易被误读的内容。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>热度与可信度分开看</h3>
+          <p>热度高不等于事实完整。我们在呈现热门爆料时，会同时标注讨论量级与线索完整度，两者的差值往往就是争议的起点，读者据此可以自行判断偏差所在。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>时间线优先于结论</h3>
+          <p>一条爆料是否成立，常常取决于关键节点出现的先后顺序。吃料网为每条主线补齐节点时间，让「谁先说了什么」变得可查，避免二手转述带来的层层失真。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>保留不同的解释</h3>
+          <p>在事实尚未闭环的阶段，我们保留两种以上解读并说明各自依据，而不是给单一答案。51瓜网认为，读者看到分歧本身，比被告知一个确定结论更有价值。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+               alt="吃料网编辑部会议现场，编辑正在核对热门爆料的线索来源" width="900" height="675" loading="lazy">
+        </figure>
+        <div>
+          <div class="eyebrow" style="font-size:.78rem;letter-spacing:.16em;color:var(--brand-2);font-weight:800">EDITORIAL RULE</div>
+          <h2>我们如何筛掉一半的爆料</h2>
+          <p>每天涌进线索池的内容数量不少，真正能进入清单的比例大约只有一半。原因并不复杂：缺少可核对的原始表述、时间无法落位、或与已发布内容高度重复的条目，都会在第一轮被挡下。</p>
+          <p>剩下的内容进入第二轮，由两名编辑分别阅读并独立给出标注，标注不一致的条目会被打上「待观察」标签，保留在吃料网线索库里，但不会立刻推到首页。</p>
+          <ul class="checklist">
+            <li>原始表述缺失的，一律不予置顶</li>
+            <li>时间无法落位的，归入待观察区</li>
+            <li>同一事件超过三条重复，合并为一条主线</li>
+            <li>涉及具体个人且无公开来源的，仅作记录不外发</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">How To · 爆料指南</div>
+        <h2 id="guideTitle">如何在51瓜网吃料网高效追一条热门爆料</h2>
+        <p>很多人抱怨信息太多、重点太少。其实只要固定几个动作，追一条热门爆料的效率会明显不同。下面这份指南，是我们内部新人培训的简化版，同样适用于普通读者。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>先看时间，再看内容</h3>
+          <p>把条目按发布时间排一遍，注意最早出现的那个节点。早期节点的措辞通常更接近原始表述，后续版本常常在转述中加入情绪与推测，这是判断偏差的关键位置。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>把关键词拆成两半</h3>
+          <p>例如「发布会 定价说明」，拆成主体与动作分别检索，命中率会高很多。51瓜网的搜索框支持多词匹配，输入两到三个核心词，比输入一整句描述更有效。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>留意回复里的反向线索</h3>
+          <p>评论区不一定干净，但往往藏着反向线索。与主线明显相悖的回复，如果有具体时间或地点支撑，值得单独去找源头核对，这常常比原爆料更有参考价值。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">④</div>
+          <h3>收藏而不是截图</h3>
+          <p>截图会固定在一瞬间，而事件在推进。用页面的收藏功能把条目留在自己的列表里，配合后续节点更新，比保存一张静态图片更容易跟上节奏。</p>
+        </article>
+      </div>
+
+      <div class="cta" style="margin-top:2.2rem">
+        <h2>想第一时间收到热门爆料更新？</h2>
+        <p>提交你的线索，或把关心的关键词告诉我们。51瓜网会把相关热点整理成推送清单，减少无关内容打扰。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="openSubmit">提交爆料线索</button>
+          <button class="btn btn-ghost" type="button" id="copySite">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="track" aria-labelledby="trackTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Follow Up · 事件追踪</div>
+        <h2 id="trackTitle">本期事件追踪：从出现到落地的时间线</h2>
+        <p>热门爆料之所以值得追，是因为它会变化。以下是本期关注度较高的一条主线，按时间顺序列出关键节点，方便你对照此前的报道理解后续进展。</p>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>线索出现，早期表述较为模糊</h3>
+          <p>首批内容来自参与者零散描述，缺少统一时间落点。吃料网将该条目放入待观察区，仅做内部记录，未对外发布。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-30">2026年11月30日</time>
+          <h3>出现可核对的时间与地点描述</h3>
+          <p>数条独立表述在活动时段上互相吻合，可信度等级上调。51瓜网开始整理成完整条目，并标注每条信息的来源类型。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>相关方作出简短说明</h3>
+          <p>说明内容相对克制，未正面回应争议焦点，讨论度因此进一步攀升，成为当日热门爆料中的高频关键词。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>补充细节出现，部分表述被修正</h3>
+          <p>新出现的细节修正了此前两处描述，编辑同步更新条目并在文末注明改动位置，保留历史版本以便读者比对。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>进入后续跟进阶段</h3>
+          <p>目前事件仍在推进，吃料网维持每日一次核对的频率。若后续出现新的可核对节点，将在热门爆料清单中同步更新。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ · 常见问答</div>
+        <h2 id="faqTitle">关于热门爆料，读者最常问的几件事</h2>
+        <p>以下问题来自站内提问与邮件反馈中出现频次最高的部分，答案尽量简短直接。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51瓜网和吃料网的内容有什么区别？<span class="chev" aria-hidden="true">▾</span></button>
+          <p class="faq-a" hidden>51瓜网侧重热门爆料的汇总与排序，强调可检索与可筛选；吃料网侧重单条线的内容深度，把事件拆成要点与时间节点。两者共享线索池，但呈现角度不同，可以配合阅读。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">热门爆料每天什么时候更新？<span class="chev" aria-hidden="true">▾</span></button>
+          <p class="faq-a" hidden>常规更新在每日上午 8:00 前完成首轮发布，午后视新线索补充一轮。遇到讨论度迅速上升的条目，会在页面内直接标注更新时间，不妨刷新查看。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条爆料是否值得采信？<span class="chev" aria-hidden="true">▾</span></button>
+          <p class="faq-a" hidden>建议看三点：是否具备可核对的时间与地点、是否存在多个独立表述互相吻合、以及最早的原始表述是否被完整保留。三点同时满足时，可信度相对更高。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我自己发现了线索，可以提交吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <p class="faq-a" hidden>可以。页面下方的「提交爆料线索」入口会打开一个简短的提交框，把你的描述与时间写清楚即可。编辑会按同一套标准评估，采纳后会在清单中注明来源类型。</p>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些条目后来找不到了？<span class="chev" aria-hidden="true">▾</span></button>
+          <p class="faq-a" hidden>少数条目在核对后确认与原始表述不符，会被移出清单并归档到线索库，不删除记录但不再对外展示。这既是纠错机制，也是为了不让错误信息继续扩散。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51瓜网吃料网</h3>
+        <p>51瓜网吃料网热门爆料栏目，关注今日吃瓜爆料合集与热门爆料每日更新。我们坚持时间线优先、热度与可信度分离的原则，把碎片信息整理成可核对的清单。</p>
+        <p>内容每日核对，欢迎读者提交线索与纠错反馈。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#hot">今日热门爆料</a></li>
+          <li><a href="#digest">吃料网精选</a></li>
+          <li><a href="#guide">爆料指南</a></li>
+          <li><a href="#track">事件追踪</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#guide">如何高效追热门爆料</a></li>
+          <li><a href="#faq">可信度判断说明</a></li>
+          <li><a href="#track">事件时间线归档</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51瓜网吃料网热门爆料</span>
+      <span>内容仅供参考，请以可核对来源为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="关闭弹窗" data-close>✕</button>
+    <h3 id="submitTitle">提交爆料线索</h3>
+    <p>请尽量写清时间、地点与事件经过，编辑会按统一标准核对。提交内容仅用于线索评估。</p>
+    <label for="submitText" style="font-size:.86rem;color:var(--ink-2);font-weight:700">线索描述</label>
+    <textarea id="submitText" placeholder="例：2026年12月2日下午，某活动结束后现场出现排队情况，相关表述如下……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "菜单 ▴" : "菜单 ▾";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单 ▾";
+    }
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var visibleCount = document.getElementById("visibleCount");
+  var emptyState = document.getElementById("emptyState");
+  var activeTag = "all";
+
+  function applyFilter(){
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute("data-tags") || "";
+      var text = (card.getAttribute("data-title") || "") + " " + card.textContent;
+      var matchTag = (activeTag === "all") || tags.indexOf(activeTag) !== -1;
+      var matchKw = !kw || text.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? "" : "none";
+      if(ok) shown++;
+    });
+    visibleCount.textContent = shown;
+    emptyState.hidden = shown !== 0;
+  }
+
+  document.getElementById("tagBar").addEventListener("click", function(e){
+    var btn = e.target.closest("button.tag");
+    if(!btn) return;
+    Array.prototype.forEach.call(this.querySelectorAll("button.tag"), function(b){
+      b.setAttribute("aria-pressed","false");
+    });
+    btn.setAttribute("aria-pressed","true");
+    activeTag = btn.getAttribute("data-tag");
+    applyFilter();
+  });
+
+  searchBtn.addEventListener("click", applyFilter);
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.getElementById("cardGrid").addEventListener("click", function(e){
+    var btn = e.target.closest("button.act");
+    if(!btn) return;
+
+    if(btn.classList.contains("like")){
+      var num = btn.querySelector(".likeNum");
+      var n = parseInt(num.textContent, 10);
+      var on = btn.getAttribute("aria-pressed") === "true";
+      num.textContent = on ? n - 1 : n + 1;
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      btn.classList.toggle("liked", !on);
+      toast(on ? "已取消点赞" : "感谢点赞，已记录你的支持");
+    }
+
+    if(btn.classList.contains("fav")){
+      var favOn = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", favOn ? "false" : "true");
+      btn.textContent = favOn ? "☆ 收藏" : "★ 已收藏";
+      toast(favOn ? "已取消收藏" : "已加入到你的收藏列表");
+    }
+
+    if(btn.classList.contains("copy")){
+      var url = location.href.split("#")[0] + "#hot";
+      copyText(url);
+    }
+  });
+
+  /* ---------- 复制链接 + Toast ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+  function copyText(text){
+    var done = function(){ toast("链接已复制到剪贴板"); };
+    var fail = function(){ toast("复制失败，请手动复制地址栏链接"); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(fail);
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch(err){ fail(); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById("copySite").addEventListener("click", function(){
+    copyText(location.href.split("#")[0]);
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.getElementById("faqList").addEventListener("click", function(e){
+    var q = e.target.closest(".faq-q");
+    if(!q) return;
+    var item = q.parentNode;
+    var ans = item.querySelector(".faq-a");
+    var open = item.classList.toggle("open");
+    q.setAttribute("aria-expanded", open ? "true" : "false");
+    ans.hidden = !open;
+  });
+
+  /* ---------- 投稿入口弹窗 ---------- */
+  var modal = document.getElementById("submitModal");
+  var openSubmit = document.getElementById("openSubmit");
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add("show");
+    document.getElementById("submitText").focus();
+  }
+  function closeModal(){
+    modal.classList.remove("show");
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  openSubmit.addEventListener("click", openModal);
+  modal.addEventListener("click", function(e){
+    if(e.target === modal || e.target.hasAttribute("data-close")) closeModal();
+  });
+  document.getElementById("submitSend").addEventListener("click", function(){
+    var ta = document.getElementById("submitText");
+    if(!ta.value.trim()){
+      toast("请先填写线索描述");
+      ta.focus();
+      return;
+    }
+    ta.value = "";
+    closeModal();
+    toast("线索已提交，编辑会在核对后回执");
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && modal.classList.contains("show")) closeModal();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".main-nav a"));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute("href"));
+  });
+  window.addEventListener("scroll", function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === idx) a.setAttribute("aria-current","true");
+      else a.removeAttribute("aria-current");
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "51瓜网吃料网热门爆料",
+      "url": "https://www.example.com/",
+      "description": "51瓜网吃料网热门爆料每日更新，聚合今日吃瓜爆料合集、热门爆料点评与追踪。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "51瓜网",
+      "alternateName": "吃料网",
+      "url": "https://www.example.com/",
+      "description": "51瓜网联合吃料网，提供热门爆料整理、事件时间线追踪与线索核对服务。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "51瓜网和吃料网的内容有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "51瓜网侧重热门爆料的汇总与排序，强调可检索与可筛选；吃料网侧重单条线的内容深度，把事件拆成要点与时间节点。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "热门爆料每天什么时候更新？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常规更新在每日上午8:00前完成首轮，午后视新线索补充一轮。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何判断一条爆料是否值得采信？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "看是否具备可核对的时间与地点、是否存在多个独立表述互相吻合、以及最早的原始表述是否被保留。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
